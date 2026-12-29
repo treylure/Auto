@@ -8,7 +8,7 @@ Trả lời chủ dự án bằng tiếng Việt, ngắn gọn. Agent lo phần 
 - `node tools/auto.mjs quan du-lieu/<ma>.json [số bàn]`: web của khách và tờ QR
 - `node tools/auto.mjs bao-gia du-lieu/<ma>.json <menu|web|cham-soc>`: báo giá
 
-Thông tin người bán và bảng giá nằm trong `dich-vu.json`.
+Thông tin người bán và bảng giá nằm trong `dich-vu.json`. Repo còn công khai thì không commit số tài khoản ngân hàng vào file này.
 
 ## Việc thường gặp
 - "Làm web cho quán..." dùng skill `lam-web`
