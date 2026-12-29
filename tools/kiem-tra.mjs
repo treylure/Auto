@@ -4,6 +4,8 @@ export const LOAI = ['quan-an', 'ca-phe', 'tiem'];
 const TUYET_DOI = /(nhất|duy nhất|tốt nhất|số một|số 1)(?![\p{L}\d])/iu;
 const CHUA_BENH = /(chữa (khỏi|bệnh)|trị dứt|đặc trị|khỏi hẳn|cam kết khỏi)/iu;
 
+export const kiemTraCau = c => TUYET_DOI.test(c) ? `Câu "${c}" dùng từ tuyệt đối, cần tài liệu chứng minh` : CHUA_BENH.test(c) ? `Câu "${c}" hứa hẹn chữa bệnh` : null;
+
 export function kiemTra(q) {
   const loi = [];
   const can = (ok, m) => ok || loi.push(m);

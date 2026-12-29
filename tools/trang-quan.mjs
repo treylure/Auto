@@ -17,6 +17,8 @@ const KIEU = {
   tiem: { nen: '#e58a94', chu: '#33131d', nhan: '#fff0ea', font: 'Playfair Display', w: 700 }
 };
 
+const ldJson = q => q.url ? `<script type="application/ld+json">${json({ '@context': 'https://schema.org', '@type': { 'quan-an': 'Restaurant', 'ca-phe': 'CafeOrCoffeeShop', tiem: 'BeautySalon' }[q.loai], name: q.ten, address: q.diaChi, telephone: q.dienThoai, url: q.url })}</script>` : '';
+
 export function trangQuan(q) {
   const k = KIEU[q.loai];
   const lich = q.loai === 'tiem';
@@ -39,7 +41,7 @@ export function trangQuan(q) {
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(q.ten)}</title>
 <meta name="claude:search" content="Trang web mẫu của một quán nhỏ, có danh sách món kèm giá, chọn món để tạo đơn và thông tin liên hệ.">
-<meta name="description" content="${esc(moTa)}"><meta property="og:title" content="${esc(q.ten)}"><meta property="og:description" content="${esc(moTa)}">${q.demo ? '<meta name="robots" content="noindex">' : ''}
+<meta name="description" content="${esc(moTa)}"><meta property="og:title" content="${esc(q.ten)}"><meta property="og:description" content="${esc(moTa)}">${q.demo || q.nhap ? '<meta name="robots" content="noindex">' : ldJson(q)}
 <meta name="theme-color" content="${k.nen}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${k.font.replace(/ /g, '+')}${k.w === 700 ? ':wght@700' : ''}&family=Be+Vietnam+Pro:wght@400;600&display=swap">
 <style>
@@ -73,7 +75,7 @@ footer{padding-block:32px 90px}footer .r{display:grid;grid-template-columns:repe
 @media(max-width:640px){header .r{grid-template-columns:1fr;gap:8px;padding-block:24px}header svg{max-height:210px;order:-1}main li{grid-template-columns:1fr auto}main li button,main li em{grid-column:2}main li div{grid-row:1/3}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-${q.demo ? '<div class="demo">Trang mẫu. Tên quán, địa chỉ và giá là hư cấu.</div>' : ''}
+${q.demo ? '<div class="demo">Trang mẫu. Tên quán, địa chỉ và giá là hư cấu.</div>' : q.nhap ? '<div class="demo">Bản xem thử</div>' : ''}
 <header><div class="r"><div><h1>${esc(q.ten)}</h1><p>${esc(q.khauHieu)}</p><p>${esc(q.diaChi)}<br>${esc(q.gio)}</p>
 <div class="nut"><a href="#menu">Xem ${t.muc.toLowerCase()}</a>${q.dienThoai ? `<a href="tel:${esc(q.dienThoai)}">Gọi ${esc(q.dienThoai)}</a>` : ''}<a href="${esc(map)}" target="_blank" rel="noopener">Chỉ đường</a></div></div>
 <svg viewBox="0 0 410 350" aria-hidden="true">${HINH[q.loai]}</svg></div></header>
@@ -83,7 +85,7 @@ ${datHang ? `<section class="don" id="don"><div class="r"><h2>${t.gio}</h2><p id
 <label for="ten">Tên bạn</label><input id="ten" autocomplete="name"><label for="ghi">${t.ghi}</label><input id="ghi">
 <p class="tong">Tạm tính: <span id="tong"></span></p><button id="gui">${t.gui}</button><p id="bao" role="status"></p></div></div></section>` : ''}
 <div class="r">${ck}</div>
-<footer><div class="r"><div><b>${esc(q.ten)}</b><p>${esc(q.diaChi)}</p></div><div><b>Giờ mở cửa</b><p>${esc(q.gio)}</p></div><div><b>Riêng tư</b><p>Trang này không lưu thông tin của bạn.${datHang ? ' Quán chỉ nhận được đơn khi bạn gửi qua Zalo.' : ''}</p></div></div></footer>
+<footer><div class="r"><div><b>${esc(q.ten)}</b><p>${esc(q.diaChi)}</p></div><div><b>Giờ mở cửa</b><p>${esc(q.gio)}</p></div><div><b>Riêng tư</b><p>Trang này không lưu thông tin của bạn.${datHang ? ' Quán chỉ nhận được đơn khi bạn gửi qua Zalo.' : ''}</p></div>${q.lamBoi ? `<div><b>Web</b><p><a href="${esc(q.lamBoi.url)}">Làm bởi ${esc(q.lamBoi.ten)}</a></p><p><a href="${esc(q.lamBoi.baoCao)}">Báo cáo trang này</a></p></div>` : ''}</div></footer>
 ${datHang ? `<a id="thanh" href="#don"><span id="sl"></span><span id="tt"></span></a>
 <script>{
 const DS=${json(ds)},ZALO=${json(zalo)},gio=new Map(),$=i=>document.getElementById(i),tien=n=>n.toLocaleString('vi-VN')+'đ';

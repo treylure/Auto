@@ -1,0 +1,6 @@
+.git
+node_modules
+du-lieu
+dist
+.env
+test

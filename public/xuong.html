@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap"><link rel="stylesheet" href="/app.css"><title>Web của tôi</title></head><body><div class="xuong" id="than"><nav><b id="tieuDe">Web của tôi</b><button class="phu" id="doi">Xem web</button><button id="nutDang" disabled>Đăng web</button></nav>
+<main><section class="trai"><div class="tab" role="tablist"><button role="tab" data-t="chat" aria-selected="true">Xây web</button><button role="tab" data-t="mkt" aria-selected="false">Marketing</button><button role="tab" data-t="ql" aria-selected="false">Quản lý</button></div>
+<div class="khung" id="chat" aria-live="polite"></div><div class="khung" id="mkt" hidden></div><div class="khung" id="ql" hidden></div>
+<form id="gui"><textarea id="chu" aria-label="Nhắn cho agent" placeholder="Nhắn cho agent, hoặc dán menu" maxlength="8000"></textarea><button>Gửi</button></form></section>
+<section class="phai"><iframe id="xem" title="Bản xem thử" sandbox="allow-scripts allow-popups"></iframe></section></main></div>
+<dialog id="hop" aria-labelledby="hopTen"><h2 id="hopTen"></h2><div id="hopThan"></div><p><button class="phu" id="dong">Đóng</button></p></dialog>
+<script src="/xuong.js"></script></body></html>
