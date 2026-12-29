@@ -1,0 +1,4 @@
+{"demo":true,"ten":"Tiệm Nail Mây","loai":"tiem","khauHieu":"Làm móng theo lịch hẹn, dụng cụ hấp sau mỗi khách.","diaChi":"25 đường Mẫu, phường Ví Dụ","gio":"Mở cửa 9:00 đến 20:00, nghỉ thứ Hai","nhom":[
+{"ten":"Móng tay","mon":[{"ten":"Cắt da, sửa móng","gia":50000,"moTa":"Khoảng 30 phút"},{"ten":"Sơn gel một màu","gia":120000,"moTa":"Khoảng 60 phút"},{"ten":"Úp móng gel","gia":250000,"moTa":"Khoảng 90 phút"}]},
+{"ten":"Móng chân","mon":[{"ten":"Chăm sóc móng chân","gia":80000},{"ten":"Sơn gel chân","gia":130000}]},
+{"ten":"Trang trí","mon":[{"ten":"Vẽ một ngón","gia":15000},{"ten":"Đính đá một ngón","gia":10000}]}]}

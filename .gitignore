@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Du lieu khach that: KHONG dua len repo cong khai
+du-lieu/

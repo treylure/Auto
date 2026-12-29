@@ -1,0 +1,4 @@
+{"demo":true,"ten":"Phở Bếp Lửa","loai":"quan-an","khauHieu":"Nước dùng hầm xương từ đêm, bánh phở tráng mỗi sáng.","diaChi":"12 đường Hàng Mẫu, phường Ví Dụ","gio":"Mở cửa 6:00 đến 21:30, cả tuần","nhom":[
+{"ten":"Phở","mon":[{"ten":"Phở tái","gia":50000,"moTa":"Bò thăn thái mỏng, chần vừa chín"},{"ten":"Phở chín nạm","gia":50000,"moTa":"Nạm bò luộc mềm"},{"ten":"Phở sốt vang","gia":60000,"moTa":"Bắp bò hầm rượu vang, quế, hồi"},{"ten":"Phở đặc biệt","gia":75000,"moTa":"Tái, nạm, gầu, bò viên"}]},
+{"ten":"Món thêm","mon":[{"ten":"Quẩy giòn","gia":5000},{"ten":"Trứng chần","gia":8000},{"ten":"Chén gầu","gia":35000,"het":true}]},
+{"ten":"Đồ uống","mon":[{"ten":"Trà đá","gia":5000},{"ten":"Nước sấu","gia":20000,"moTa":"Sấu ngâm đường, thêm gừng"}]}]}

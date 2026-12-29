@@ -1,0 +1,12 @@
+{
+  "ten": "Web Quán Nhỏ",
+  "zalo": "",
+  "dienThoai": "",
+  "url": "",
+  "nganHang": { "bin": "", "soTk": "", "chuTk": "" },
+  "goi": [
+    { "ma": "menu", "ten": "Menu QR", "gia": 490000, "ky": "một lần", "gom": ["Trang menu xem trên điện thoại", "Tối đa 40 món", "Tờ mã QR để in đặt bàn", "Sửa miễn phí 1 lần"] },
+    { "ma": "web", "ten": "Web đặt hàng", "gia": 1290000, "ky": "một lần", "gom": ["Mọi thứ trong gói Menu QR", "Khách chọn món, gửi đơn qua Zalo", "Mã VietQR để chuyển khoản", "Gắn tên miền riêng", "Sửa miễn phí 3 lần"] },
+    { "ma": "cham-soc", "ten": "Chăm sóc", "gia": 99000, "ky": "mỗi tháng", "gom": ["Đổi món, đổi giá trong 24 giờ làm việc", "Đăng thông báo nghỉ, khuyến mãi", "Hủy lúc nào cũng được"] }
+  ]
+}

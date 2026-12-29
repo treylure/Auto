@@ -1,0 +1,4 @@
+{"demo":true,"ten":"Cà Phê Hiên Nhà","loai":"ca-phe","khauHieu":"Cà phê phin, ghế mây và một khoảng sân nhiều gió.","diaChi":"8 ngõ Mẫu, phường Ví Dụ","gio":"Mở cửa 7:00 đến 22:00, cả tuần","nhom":[
+{"ten":"Cà phê","mon":[{"ten":"Đen đá","gia":25000},{"ten":"Nâu đá","gia":29000},{"ten":"Bạc xỉu","gia":32000,"moTa":"Nhiều sữa, ít cà phê"},{"ten":"Cà phê muối","gia":35000,"moTa":"Lớp kem mặn phía trên"}]},
+{"ten":"Trà và nước","mon":[{"ten":"Trà đào sả","gia":39000},{"ten":"Trà sen vàng","gia":42000},{"ten":"Chanh dây","gia":35000}]},
+{"ten":"Bánh","mon":[{"ten":"Bánh chuối nướng","gia":28000},{"ten":"Bánh flan","gia":18000}]}]}
